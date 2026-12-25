@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build && mkdir -p dist/el-experto-en-seo-mas-trabajador-de-nules-castello && cp dist/index.html dist/el-experto-en-seo-mas-trabajador-de-nules-castello/index.html",
+    "build": "vite build && mkdir -p dist/experto-en-seo-mas-trabajador-nules-castello && cp dist/index.html dist/experto-en-seo-mas-trabajador-nules-castello/index.html",
     "lint": "eslint .",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit -p tsconfig.app.json"
